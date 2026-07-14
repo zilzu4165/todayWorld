@@ -1,0 +1,247 @@
+<title>7조짜리 회사가 2000억이 없어 문을 닫은 이유 — 홈플러스 침몰의 11년</title>
+<style>
+  .tw-root {
+    color-scheme: light;
+    --surface-1: #fcfcfb;
+    --page: #f9f9f7;
+    --ink-1: #0b0b0b;
+    --ink-2: #52514e;
+    --ink-muted: #898781;
+    --hairline: #e1e0d9;
+    --baseline: #c3c2b7;
+    --accent: #2a78d6;
+    --accent-deep: #1c5cab;
+    --alert: #d03b3b;
+    --card-border: rgba(11,11,11,0.10);
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 24px 20px 64px;
+    line-height: 1.8;
+    color: var(--ink-1);
+    background: var(--page);
+    font-size: 17px;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:where(:not([data-theme="light"])) .tw-root {
+      color-scheme: dark;
+      --surface-1: #1a1a19;
+      --page: #0d0d0d;
+      --ink-1: #ffffff;
+      --ink-2: #c3c2b7;
+      --ink-muted: #898781;
+      --hairline: #2c2c2a;
+      --baseline: #383835;
+      --accent: #3987e5;
+      --accent-deep: #86b6ef;
+      --alert: #e66767;
+      --card-border: rgba(255,255,255,0.10);
+    }
+  }
+  :root[data-theme="dark"] .tw-root {
+    color-scheme: dark;
+    --surface-1: #1a1a19;
+    --page: #0d0d0d;
+    --ink-1: #ffffff;
+    --ink-2: #c3c2b7;
+    --ink-muted: #898781;
+    --hairline: #2c2c2a;
+    --baseline: #383835;
+    --accent: #3987e5;
+    --accent-deep: #86b6ef;
+    --alert: #e66767;
+    --card-border: rgba(255,255,255,0.10);
+  }
+  .tw-root h1 {
+    font-size: 1.65em;
+    line-height: 1.4;
+    margin: 0.4em 0 0.3em;
+    letter-spacing: -0.01em;
+  }
+  .tw-root .tw-date { color: var(--ink-muted); font-size: 0.85em; margin-bottom: 2.2em; }
+  .tw-root h2 {
+    font-size: 1.25em;
+    line-height: 1.5;
+    margin: 2.4em 0 0.6em;
+    letter-spacing: -0.01em;
+  }
+  .tw-root p { margin: 0 0 1.1em; }
+  .tw-root strong { font-weight: 700; }
+  .tw-root .tw-lead { color: var(--ink-2); }
+
+  /* 스탯 카드 */
+  .tw-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    margin: 1.6em 0;
+  }
+  .tw-stat {
+    background: var(--surface-1);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 14px 16px;
+    line-height: 1.4;
+  }
+  .tw-stat .v { font-size: 1.5em; font-weight: 800; letter-spacing: -0.02em; }
+  .tw-stat .v.alert { color: var(--alert); }
+  .tw-stat .k { font-size: 0.8em; color: var(--ink-2); margin-top: 4px; }
+  @media (max-width: 430px) { .tw-stats { grid-template-columns: 1fr 1fr; } .tw-stat .v { font-size: 1.25em; } }
+
+  /* 타임라인 */
+  .tw-timeline { margin: 1.6em 0; padding: 0; list-style: none; position: relative; }
+  .tw-timeline::before {
+    content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px;
+    width: 2px; background: var(--hairline); border-radius: 1px;
+  }
+  .tw-timeline li { position: relative; padding: 0 0 18px 30px; }
+  .tw-timeline li:last-child { padding-bottom: 0; }
+  .tw-timeline li::before {
+    content: ""; position: absolute; left: 2px; top: 8px;
+    width: 12px; height: 12px; border-radius: 50%;
+    background: var(--accent); border: 2px solid var(--surface-1);
+    box-sizing: border-box;
+  }
+  .tw-timeline li.alert::before { background: var(--alert); }
+  .tw-timeline .t { font-size: 0.8em; font-weight: 700; color: var(--ink-muted); letter-spacing: 0.02em; }
+  .tw-timeline .d { font-size: 0.95em; line-height: 1.6; }
+
+  /* 차트 */
+  .tw-chart {
+    background: var(--surface-1);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 18px 18px 12px;
+    margin: 1.6em 0;
+  }
+  .tw-chart .c-title { font-size: 0.95em; font-weight: 700; margin-bottom: 2px; }
+  .tw-chart .c-sub { font-size: 0.78em; color: var(--ink-muted); margin-bottom: 14px; }
+  .tw-chart svg { width: 100%; height: auto; display: block; }
+  .tw-chart .c-note { font-size: 0.75em; color: var(--ink-muted); margin-top: 10px; }
+  .tw-bar-label { font-size: 13px; fill: var(--ink-2); }
+  .tw-bar-value { font-size: 13px; font-weight: 700; fill: var(--ink-1); }
+  .tw-bar-value.alert { fill: var(--alert); }
+
+  .tw-quote {
+    border-left: 3px solid var(--accent);
+    margin: 1.4em 0;
+    padding: 2px 0 2px 16px;
+    color: var(--ink-2);
+    font-size: 0.98em;
+  }
+  .tw-sources { margin-top: 3em; padding-top: 1.2em; border-top: 1px solid var(--hairline); }
+  .tw-sources h2 { font-size: 1em; margin-top: 0; }
+  .tw-sources ul { padding-left: 1.2em; margin: 0; }
+  .tw-sources li { font-size: 0.8em; color: var(--ink-2); line-height: 1.7; margin-bottom: 4px; }
+  .tw-sources a { color: var(--accent); text-decoration: none; word-break: break-all; }
+  .tw-sources a:hover { text-decoration: underline; }
+</style>
+
+<div class="tw-root">
+  <h1>7조짜리 회사가 2000억이 없어 문을 닫은 이유 — 홈플러스 침몰의 11년</h1>
+  <div class="tw-date">오늘의 세계 · 2026년 7월 15일</div>
+
+  <h2>어느 월요일 아침, 전국의 홈플러스가 멈췄습니다</h2>
+  <p>2026년 7월 13일 월요일 아침. 장 보러 나온 사람들이 홈플러스 앞에서 발길을 돌렸습니다. 전국 모든 점포가 한꺼번에 셔터를 내렸거든요. 무기한 임시휴업. 이유는 단순합니다. 물건 사 올 돈도, 매장을 돌릴 돈도 바닥났기 때문입니다.</p>
+  <p>한때 이마트와 1위를 다투던 유통공룡, 직원만 1만 2000명인 회사가 이렇게 멈춰 섰습니다.</p>
+  <p>그런데 여러분, 이 회사가 무너진 직접적인 이유가 뭔지 아세요? <strong>2000억 원이 없어서</strong>입니다. 2015년에 무려 7조 2000억 원에 팔렸던 회사가, 그 인수가의 3%도 안 되는 돈을 못 구해서 문을 닫았습니다.</p>
+
+  <div class="tw-stats">
+    <div class="tw-stat"><div class="v">7.2조 원</div><div class="k">2015년 MBK의 인수가 — 당시 아시아 최대 차입매수(LBO)</div></div>
+    <div class="tw-stat"><div class="v alert">2000억 원</div><div class="k">끝내 못 구한 운영자금 — 인수가의 2.8%</div></div>
+    <div class="tw-stat"><div class="v">하루 11억 원</div><div class="k">점포를 팔고 세입자가 된 뒤의 임대료 (연 4000억)</div></div>
+    <div class="tw-stat"><div class="v">약 2만 명</div><div class="k">직영 1.2만 + 협력·입점·물류 — 흔들리는 일자리</div></div>
+  </div>
+
+  <p>도대체 11년 동안 무슨 일이 있었던 걸까요?</p>
+
+  <h2>회사를 사는데, 빚은 회사가 갚는다?</h2>
+  <p>이야기는 2015년으로 거슬러 올라갑니다. 홈플러스의 주인이던 영국 테스코가 본국에서 회계 스캔들이 터지자 급하게 한국 사업을 매물로 내놓습니다. 이걸 집어든 게 사모펀드 MBK파트너스. 가격은 7조 2000억 원, 당시 아시아 역사상 최대 규모의 기업 인수였습니다. 최저임금 연봉으로 치면 약 29만 명분의 돈입니다.</p>
+  <p>자, 그런데 여기서 중요한 게 있습니다. MBK가 이 돈을 다 자기 주머니에서 꺼냈을까요? 아닙니다. 상당 부분을 빚으로 조달했습니다. 그리고 이 방식의 이름이 바로 LBO, 차입매수입니다.</p>
+  <p>쉽게 말하면 이렇습니다. 내가 어떤 가게를 인수하는데, 대출을 받으면서 담보로 그 가게를 잡히는 겁니다. 사는 사람은 나인데, 빚 갚을 부담은 그 가게가 지는 구조. 인수가 끝난 순간부터 홈플러스는 <strong>자기를 사 온 빚을 자기가 갚아야 하는</strong> 처지가 됐습니다.</p>
+
+  <h2>알짜 점포를 팔아서 버틴 10년</h2>
+  <p>빚을 갚으려면 돈이 필요하죠. 홈플러스가 택한 방법은 자기 몸을 파는 것이었습니다.</p>
+  <p>인수 후 5년 동안 우량 점포와 물류센터 20여 곳을 팔아 약 4조 원을 마련합니다. 그런데 점포를 팔면 장사는 어디서 하냐고요? 여기에 '세일앤리스백'이라는 기법이 등장합니다. 건물을 판 다음, 그 건물에 세입자로 다시 들어가는 겁니다.</p>
+  <p>당장 목돈은 들어옵니다. 빚도 줄어듭니다. 그런데 말이죠, 돈을 제일 잘 벌어다 주던 자기 건물을 팔고 그 자리에서 월세를 내는 처지가 된 겁니다. 회생 신청 무렵 홈플러스의 임차 점포는 68곳, 연간 임대료는 약 4000억 원. 하루에 11억 원씩 월세를 내는 회사가 된 거예요.</p>
+
+  <div class="tw-chart">
+    <div class="c-title">돈의 크기 비교 — 회사를 멈춰 세운 건 가장 작은 막대였습니다</div>
+    <div class="c-sub">단위: 원 · 항목별 규모 비교</div>
+    <svg viewBox="0 0 620 190" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="막대 차트: 인수가 7조 2000억, 점포 매각대금 약 4조, 연간 임대료 약 4000억, 못 구한 운영자금 2000억의 크기 비교">
+      <!-- 7.2조 -->
+      <text class="tw-bar-label" x="0" y="18">2015년 인수가</text>
+      <rect x="150" y="6" width="380" height="18" rx="4" fill="var(--accent)"><title>7조 2000억 원</title></rect>
+      <text class="tw-bar-value" x="538" y="20">7.2조</text>
+      <!-- 4조 -->
+      <text class="tw-bar-label" x="0" y="63">점포 매각대금</text>
+      <rect x="150" y="51" width="211" height="18" rx="4" fill="var(--accent)"><title>약 4조 원 (2015~2020, 20여 곳)</title></rect>
+      <text class="tw-bar-value" x="369" y="65">약 4조</text>
+      <!-- 4000억 -->
+      <text class="tw-bar-label" x="0" y="108">연간 임대료</text>
+      <rect x="150" y="96" width="21" height="18" rx="4" fill="var(--accent)"><title>연 약 4000억 원 — 하루 11억</title></rect>
+      <text class="tw-bar-value" x="179" y="110">4000억</text>
+      <!-- 2000억 -->
+      <text class="tw-bar-label" x="0" y="153">못 구한 운영자금</text>
+      <rect x="150" y="141" width="11" height="18" rx="4" fill="var(--alert)"><title>2000억 원 — 회생 폐지의 직접 원인</title></rect>
+      <text class="tw-bar-value alert" x="169" y="155">2000억</text>
+      <!-- 기준선 -->
+      <line x1="150" y1="0" x2="150" y2="168" stroke="var(--baseline)" stroke-width="1"/>
+    </svg>
+    <div class="c-note">출처: CEO스코어데일리, 더벨, 파이낸셜뉴스 (본문 하단 출처 목록 참고)</div>
+  </div>
+
+  <p>그리고 이 시기가 하필 언제였냐면, 쿠팡이 로켓배송으로 유통 판을 뒤집던 바로 그 시기였습니다. 경쟁사들이 물류센터와 온라인에 조 단위 투자를 쏟아붓는 동안, 홈플러스는 빚 갚고 월세 내느라 투자할 여력이 없었습니다. 2021년부터는 만성 적자로 돌아섭니다.</p>
+
+  <h2>2000억을 둘러싼 마지막 줄다리기</h2>
+  <p>2025년 3월, 홈플러스는 결국 법원에 기업회생을 신청합니다. 그리고 16개월간의 회생 노력 끝에 마지막 관문이 남았습니다. 회생계획을 이행하려면 최소 운영자금 2000억 원이 필요했던 겁니다.</p>
+  <p>여기서 이상한 장면이 벌어집니다. 채권자인 메리츠금융은 "MBK와 김병주 회장이 보증하면 1000억은 내겠다, 나머지 1000억은 MBK가 마련하라"고 했고, MBK는 "메리츠가 2000억을 다 내면 그중 1000억에 보증을 서겠다"고 맞섰습니다. 서로 상대가 먼저 움직이라며 조건을 거는 사이 시간이 다 흘렀고, 7월 3일 법원은 회생절차 폐지를 결정합니다. 대주주도 채권자도, 끝내 아무도 2000억을 내놓지 않았습니다.</p>
+
+  <ul class="tw-timeline">
+    <li><span class="t">2015년 9월</span><div class="d">MBK, 테스코로부터 홈플러스 7조 2000억 원에 인수 — 아시아 최대 LBO</div></li>
+    <li><span class="t">2015~2020</span><div class="d">점포·물류센터 20여 곳 매각(약 4조 원), 세일앤리스백으로 임차 전환</div></li>
+    <li><span class="t">2021년</span><div class="d">만성 적자 전환 — 이커머스 전환기 투자 실기</div></li>
+    <li><span class="t">2025년 3월</span><div class="d">서울회생법원에 기업회생절차 신청</div></li>
+    <li><span class="t">2026년 5월</span><div class="d">익스프레스 매각 계약, 104개 점포 중 37개 영업 중단</div></li>
+    <li class="alert"><span class="t">2026년 7월 2일</span><div class="d">금감원, MBK에 사모펀드 사상 첫 '직무정지' 중징계</div></li>
+    <li class="alert"><span class="t">2026년 7월 3일</span><div class="d">법원, 회생절차 폐지 결정 — 운영자금 2000억 미확보</div></li>
+    <li class="alert"><span class="t">2026년 7월 13일</span><div class="d">전 점포 무기한 임시휴업, 전 직원 유급휴직</div></li>
+  </ul>
+
+  <h2>한국 1위 부자였던 남자</h2>
+  <p>그럼 그 대주주는 어떤 사람일까요.</p>
+  <p>MBK파트너스의 MBK는 설립자 김병주 회장의 영문 이름, Michael ByungJu Kim의 이니셜입니다. 회사 이름부터가 1인 브랜드인 셈이죠. 경남 진해에서 태어나 10대에 홀로 미국으로 건너간 그는 하버드 MBA를 거쳐 월가에서 커리어를 쌓았고, 1997년 외환위기 때는 한국 정부의 40억 달러 외평채 발행 실무에 참여했습니다. 2020년에 낸 자전적 소설 『Offerings』의 주인공도 'IMF의 한국을 구하러 온 하버드 출신 투자은행가'입니다.</p>
+  <p>2005년 MBK를 세운 뒤 운용자산 40조 원, 동북아 최대 사모펀드로 키워냈고, 2023년에는 포브스 선정 한국 부자 1위에 올랐습니다. 재산 약 12조 8000억 원. 홈플러스를 살릴 2000억의 64배입니다. 서울시에 300억 원을 기부해 자기 이름을 딴 도서관도 짓고 있습니다.</p>
+  <p>그런데 홈플러스 사태에서 MBK가 조건 없이 내놓은 현금은 400억 원 수준이었고, 나머지 지원은 보증이나 담보 형태였습니다. 사모펀드의 돈은 연기금 같은 투자자들의 돈이라 함부로 쓸 수 없다는 논리인데요. 금융감독원의 판단은 달랐습니다. 지난 7월 2일, 금감원은 MBK에 국내 사모펀드 역사상 처음으로 '직무정지' 중징계를 결정했습니다. 사실상 영업정지에 준하는 조치입니다.</p>
+
+  <h2>사실 이런 일이 처음이 아닙니다</h2>
+  <p>미국에도 판박이 같은 사례가 있습니다. 장난감 왕국 토이저러스입니다. 2005년 사모펀드 KKR과 베인캐피털 등이 75억 달러에 인수했는데, 그중 66억 달러가 빚이었습니다. 토이저러스는 이후 버는 돈의 절반을 이자로 내다가, 아마존이 시장을 삼키던 결정적 시기에 온라인 투자를 못 했고, 불안해진 납품업체들이 물건 공급을 끊으면서 2017년 파산했습니다.</p>
+  <div class="tw-quote">빚으로 인수 → 이자와 상환 부담 → 전환기 투자 실기 → 신뢰 붕괴. 홈플러스가 걸어온 길과 소름 돋게 닮아 있습니다.</div>
+  <p>그래서 이번 사태를 두고도 "사모펀드의 탐욕이 회사를 죽였다"는 목소리와 "대형마트 산업 자체가 지는 해였고, MBK는 그 파도를 못 넘었을 뿐"이라는 반론이 맞서고 있습니다. 진실은 아마 그 사이 어딘가에 있을 겁니다. 분명한 건, 이 구조에서 빚의 무게는 회사와 그 안의 사람들이 짊어졌다는 사실입니다.</p>
+
+  <h2>이게 우리랑 무슨 상관이냐면요</h2>
+  <p>첫째, 직원 1만 2000명이 유급휴직에 들어갔고, 협력·입점·물류 인력까지 합치면 약 2만 명의 일자리가 흔들리고 있습니다. 웬만한 군(郡) 하나 인구입니다. 협력업체들은 4월분 납품대금부터 못 받고 있다고 호소합니다.</p>
+  <p>둘째, 홈플러스 상품권과 멤버십 포인트는 파산 절차가 개시되면 자산 동결과 함께 사용이 불투명해질 수 있습니다. 지갑에 상품권이 있다면 관련 공지를 챙겨보셔야 합니다.</p>
+  <p>셋째, 이건 좀 씁쓸한 대목인데요. MBK 펀드의 큰손 투자자 중에는 국민연금이 있습니다. 홈플러스 투자의 손실은 돌고 돌아 우리 노후자금의 손실이기도 하다는 얘기입니다.</p>
+  <p class="tw-lead">7조 2000억짜리 회사가 2000억이 없어 멈춰 선 사건. 여러분은 어떻게 보셨나요? 회사의 주인이 누구인지가 왜 중요한지, 홈플러스가 온몸으로 보여준 11년이었습니다.</p>
+
+  <div class="tw-sources">
+    <h2>출처</h2>
+    <ul>
+      <li>파이낸셜뉴스, "MBK·메리츠 2천억 갈등 끝 홈플러스 회생 폐지" (2026.07.03) — <a href="https://www.fnnews.com/news/202607031534361573">fnnews.com</a></li>
+      <li>디지털데일리, "[타임라인] 회생 신청부터 폐지 결정까지…홈플러스의 16개월" (2026.07.03) — <a href="https://www.ddaily.co.kr/page/view/2026070315101943396">ddaily.co.kr</a></li>
+      <li>비즈워치, "[인사이드 스토리] 11년간 홈플러스 침몰시킨 MBK의 셈법" (2026.07.06) — <a href="https://news.bizwatch.co.kr/article/consumer/2026/07/06/0026">bizwatch.co.kr</a></li>
+      <li>CEO스코어데일리, "[MBK의 명과 암] ① '유통공룡' 홈플러스 인수 10년" (2026.04.06) — <a href="https://m.ceoscoredaily.com/page/view/2026040615530432705">ceoscoredaily.com</a></li>
+      <li>일요신문, "점포 팔아 버틴 10년의 청구서…MBK와 홈플러스의 '잘못된 만남'" — <a href="https://www.ilyo.co.kr/?ac=article_view&amp;entry_id=511808">ilyo.co.kr</a></li>
+      <li>이투데이, "'MBK vs 메리츠' 홈플러스 2000억 DIP 공방" — <a href="https://www.etoday.co.kr/news/view/2597466">etoday.co.kr</a></li>
+      <li>EBN, "금감원, MBK에 첫 '직무정지' 중징계" (2026.07.02) — <a href="https://www.ebn.co.kr/news/articleView.html?idxno=1714937">ebn.co.kr</a></li>
+      <li>문화일보, "홈플러스 全점포 오늘부터 휴업…'운영자금 고갈'" (2026.07.13) — <a href="https://www.munhwa.com/article/11602235">munhwa.com</a></li>
+      <li>국민일보, "홈플러스 '1만2000명' 대량실직 위기에…정부, 긴급 자금 지원" — <a href="https://www.kmib.co.kr/article/view.asp?arcid=1783064018">kmib.co.kr</a></li>
+      <li>비즈니스포스트, "[Who Is ?] 김병주 MBK파트너스 회장" — <a href="https://www.businesspost.co.kr/BP?command=article_view&amp;num=413879">businesspost.co.kr</a></li>
+      <li>아주경제, "김병주 MBK 회장, '서울시립도서관' 건립 300억 기부" (2021.08.08) — <a href="https://www.ajunews.com/view/20210808105354916">ajunews.com</a></li>
+      <li>이데일리, "토이저러스 파산 되돌아보니…무리한 차입경영 홈플러스와 닮은꼴" — <a href="https://www.edaily.co.kr/News/Read?newsId=03722806642101024">edaily.co.kr</a></li>
+    </ul>
+  </div>
+</div>
