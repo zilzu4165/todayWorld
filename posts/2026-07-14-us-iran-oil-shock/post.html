@@ -1,0 +1,316 @@
+<title>트럼프가 바다 위에 세운 '세계에서 가장 비싼 톨게이트'</title>
+<style>
+  :root {
+    --bg: #F4F6F7;
+    --surface: #FCFDFD;
+    --ink: #182430;
+    --ink-2: #4C5B69;
+    --ink-3: #7C8894;
+    --line: #DDE3E7;
+    --accent: #A35A00;        /* crude amber */
+    --accent-strong: #7C4400;
+    --accent-soft: #F3E3CC;
+    --sea: #10606E;           /* strait teal */
+    --shadow: 0 1px 2px rgba(24,36,48,.05), 0 8px 24px rgba(24,36,48,.06);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #10171E;
+      --surface: #182129;
+      --ink: #E8EDF1;
+      --ink-2: #A5B2BD;
+      --ink-3: #71808D;
+      --line: #29343E;
+      --accent: #E09A3E;
+      --accent-strong: #F0B96A;
+      --accent-soft: #33301F;
+      --sea: #5FB3C2;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+    }
+  }
+  :root[data-theme="light"] {
+    --bg: #F4F6F7; --surface: #FCFDFD; --ink: #182430; --ink-2: #4C5B69;
+    --ink-3: #7C8894; --line: #DDE3E7; --accent: #A35A00; --accent-strong: #7C4400;
+    --accent-soft: #F3E3CC; --sea: #10606E;
+    --shadow: 0 1px 2px rgba(24,36,48,.05), 0 8px 24px rgba(24,36,48,.06);
+  }
+  :root[data-theme="dark"] {
+    --bg: #10171E; --surface: #182129; --ink: #E8EDF1; --ink-2: #A5B2BD;
+    --ink-3: #71808D; --line: #29343E; --accent: #E09A3E; --accent-strong: #F0B96A;
+    --accent-soft: #33301F; --sea: #5FB3C2;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
+  }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", Pretendard, "Noto Sans KR", "Malgun Gothic", sans-serif;
+    line-height: 1.8;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 56px 20px 80px; }
+  .mono { font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, monospace; font-variant-numeric: tabular-nums; }
+
+  /* ── header ── */
+  .eyebrow {
+    display: flex; align-items: center; gap: 10px;
+    font-size: 12.5px; letter-spacing: .14em; color: var(--ink-3);
+    text-transform: uppercase; margin-bottom: 22px;
+  }
+  .eyebrow::before { content: ""; width: 26px; height: 2px; background: var(--accent); }
+  h1 {
+    font-size: clamp(28px, 5.4vw, 40px); line-height: 1.32; letter-spacing: -0.02em;
+    font-weight: 800; margin: 0 0 18px; text-wrap: balance;
+  }
+  .lede { font-size: 17.5px; color: var(--ink-2); margin: 0 0 36px; text-wrap: pretty; }
+
+  /* ── stat strip ── */
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0 0 52px; }
+  @media (max-width: 560px) { .stats { grid-template-columns: 1fr; } }
+  .stat {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+    padding: 16px 16px 14px; box-shadow: var(--shadow);
+  }
+  .stat .k { font-size: 12px; color: var(--ink-3); letter-spacing: .04em; margin-bottom: 6px; }
+  .stat .v { font-size: 26px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.15; }
+  .stat .v em { font-style: normal; color: var(--accent); }
+  .stat .d { font-size: 12.5px; color: var(--ink-2); margin-top: 4px; line-height: 1.5; }
+
+  /* ── article ── */
+  h2 {
+    font-size: 21px; font-weight: 800; letter-spacing: -0.01em;
+    margin: 56px 0 16px; line-height: 1.4; text-wrap: balance;
+  }
+  h2::before { content: ""; display: block; width: 26px; height: 3px; background: var(--accent); margin-bottom: 14px; border-radius: 2px; }
+  p { margin: 0 0 20px; }
+  strong { font-weight: 700; }
+  .num { font-variant-numeric: tabular-nums; }
+
+  /* ── callout: toll math ── */
+  .callout {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+    padding: 20px 22px; margin: 28px 0; box-shadow: var(--shadow);
+  }
+  .callout .t { font-size: 13px; letter-spacing: .1em; color: var(--ink-3); text-transform: uppercase; margin-bottom: 12px; }
+  .toll-bar { display: flex; height: 34px; border-radius: 6px; overflow: hidden; margin: 6px 0 10px; }
+  .toll-bar .cargo { flex: 8; background: var(--sea); opacity: .32; }
+  .toll-bar .fee { flex: 2; background: var(--accent); margin-left: 2px; }
+  .toll-legend { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; color: var(--ink-2); flex-wrap: wrap; }
+  .toll-legend b { color: var(--ink); }
+  .callout .note { font-size: 12px; color: var(--ink-3); margin-top: 10px; }
+
+  /* ── timeline ── */
+  .timeline { margin: 30px 0 8px; padding: 0; list-style: none; position: relative; }
+  .timeline::before { content: ""; position: absolute; left: 5px; top: 6px; bottom: 6px; width: 2px; background: var(--line); border-radius: 1px; }
+  .timeline li { position: relative; padding: 0 0 22px 30px; }
+  .timeline li:last-child { padding-bottom: 0; }
+  .timeline .dot {
+    position: absolute; left: 0; top: 7px; width: 12px; height: 12px; border-radius: 50%;
+    background: var(--surface); border: 3px solid var(--ink-3); box-sizing: border-box;
+  }
+  .timeline li.hot .dot { border-color: var(--accent); }
+  .timeline .when { font-size: 12.5px; letter-spacing: .06em; color: var(--ink-3); display: block; }
+  .timeline li.hot .when { color: var(--accent); font-weight: 700; }
+  .timeline .what { font-size: 15.5px; line-height: 1.65; color: var(--ink); }
+  .timeline .what small { color: var(--ink-2); }
+
+  /* ── pull quote ── */
+  .pull {
+    margin: 34px 0; padding: 6px 0 6px 22px; border-left: 3px solid var(--accent);
+    font-size: 20px; font-weight: 700; line-height: 1.6; letter-spacing: -0.01em; text-wrap: balance;
+  }
+  .pull cite { display: block; font-size: 13px; font-weight: 400; font-style: normal; color: var(--ink-3); margin-top: 8px; }
+
+  /* ── chart ── */
+  figure.chart { margin: 30px 0; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px 22px 16px; box-shadow: var(--shadow); }
+  figure.chart figcaption { font-size: 15px; font-weight: 700; margin-bottom: 2px; }
+  figure.chart .sub { font-size: 12.5px; color: var(--ink-3); margin-bottom: 18px; }
+  .hbar { margin-bottom: 14px; }
+  .hbar:last-of-type { margin-bottom: 6px; }
+  .hbar .lbl { display: flex; justify-content: space-between; align-items: baseline; font-size: 13.5px; color: var(--ink-2); margin-bottom: 5px; gap: 12px; }
+  .hbar .lbl .val { font-weight: 700; color: var(--ink); }
+  .hbar .track { height: 22px; border-radius: 0 4px 4px 0; }
+  .hbar .fill { height: 100%; border-radius: 0 4px 4px 0; background: var(--accent); opacity: .45; transition: opacity .15s; }
+  .hbar:hover .fill { opacity: .65; }
+  .hbar.hot .fill { opacity: 1; }
+  figure.chart .foot { font-size: 12px; color: var(--ink-3); margin-top: 12px; line-height: 1.6; }
+
+  /* ── wallet cards ── */
+  .wallet { display: grid; gap: 10px; margin: 26px 0 8px; }
+  .wcard { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; box-shadow: var(--shadow); }
+  .wcard .h { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
+  .wcard .h b { font-size: 15.5px; }
+  .wcard .h .fig { font-size: 15px; font-weight: 800; color: var(--accent); white-space: nowrap; }
+  .wcard p { font-size: 14.5px; color: var(--ink-2); margin: 0; line-height: 1.7; }
+
+  /* ── closing / footer ── */
+  .closing { margin-top: 8px; font-size: 17px; font-weight: 600; }
+  footer { margin-top: 60px; padding-top: 24px; border-top: 1px solid var(--line); }
+  footer .src-t { font-size: 12.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 10px; }
+  footer ul { margin: 0 0 18px; padding-left: 18px; }
+  footer li { font-size: 13px; color: var(--ink-2); line-height: 1.7; }
+  footer .disc { font-size: 12px; color: var(--ink-3); }
+  footer .brand { margin-top: 22px; font-size: 13px; font-weight: 700; letter-spacing: .12em; color: var(--ink-3); }
+  footer .brand span { color: var(--accent); }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">오늘의 세계 · 2026년 7월 14일 화요일</div>
+    <h1>트럼프가 바다 위에 세운<br>'세계에서 가장 비싼 톨게이트'</h1>
+    <p class="lede">종전 20일 만에 다시 불붙은 미국-이란 충돌. 트럼프는 호르무즈 해협에 "통행료 20%"를 선언했고, 유가는 6년 만에 최대폭으로 폭등했습니다. 그 계산서가 오늘 밤 미국 CPI와 다음 달 우리 주유소 영수증으로 날아옵니다.</p>
+  </header>
+
+  <div class="stats">
+    <div class="stat">
+      <div class="k">브렌트유 (7/13 하루)</div>
+      <div class="v mono"><em>+9.6%</em></div>
+      <div class="d">배럴당 $83.30 — 2020년 5월 이후 최대 상승폭</div>
+    </div>
+    <div class="stat">
+      <div class="k">WTI</div>
+      <div class="v mono">$77.77</div>
+      <div class="d">하루 +8%, 한 달 만의 최고치 부근</div>
+    </div>
+    <div class="stat">
+      <div class="k">美 7월 금리인상 확률</div>
+      <div class="v mono"><em>50%</em></div>
+      <div class="d">열흘 전엔 '동결' 확률이 82%였다</div>
+    </div>
+  </div>
+
+  <article>
+    <p>여러분, 세계에서 가장 비싼 톨게이트가 어디 있는지 아세요?</p>
+    <p>경부고속도로 아닙니다. 어제부로 그 기록은 바다 한가운데로 넘어갔습니다. 도널드 트럼프 미국 대통령이 호르무즈 해협을 지나는 배들에게 선언했거든요. <strong>"안전하게 지나가고 싶으면, 싣고 있는 화물의 20%를 내라."</strong></p>
+
+    <div class="callout">
+      <div class="t">통행료 계산서 — 초대형 유조선(VLCC) 1척 기준</div>
+      <div class="toll-bar" role="img" aria-label="화물 가치 약 1억6천만 달러 중 통행료 20%인 3,200만 달러 비중을 나타낸 막대">
+        <div class="cargo"></div>
+        <div class="fee"></div>
+      </div>
+      <div class="toll-legend">
+        <span>화물(원유 약 200만 배럴) <b class="mono">약 $1.6억</b></span>
+        <span>통행료 20% <b class="mono">약 $3,200만 ≈ 440억 원</b></span>
+      </div>
+      <div class="note">※ 배럴당 80달러 가정 단순 계산. 한 번 통과할 때마다 서울 아파트 수십 채 값.</div>
+    </div>
+
+    <p>그리고 이 선언 하루 만에, 국제유가는 6년 만에 최대폭으로 폭등했습니다.</p>
+
+    <h2>잉크도 마르기 전에 — 20일짜리 종전</h2>
+    <p>자, 이 이야기를 이해하려면 딱 넉 달만 거슬러 올라가면 됩니다.</p>
+
+    <ul class="timeline">
+      <li>
+        <span class="dot"></span><span class="when mono">2026. 2. 28</span>
+        <div class="what">미국·이스라엘, 이란 전역 기습 공습 — 최고지도자 하메네이 사망 <small>· 전쟁 발발</small></div>
+      </li>
+      <li>
+        <span class="dot"></span><span class="when mono">3. 8</span>
+        <div class="what">아들 모즈타바 하메네이, 새 최고지도자로 지명</div>
+      </li>
+      <li>
+        <span class="dot"></span><span class="when mono">3월</span>
+        <div class="what">이란, 호르무즈 봉쇄 선언 — 두바이유 한때 <span class="num">170달러</span></div>
+      </li>
+      <li>
+        <span class="dot"></span><span class="when mono">6. 17</span>
+        <div class="what">미국-이란 종전 양해각서(MOU) 서명 <small>· 유가 안정</small></div>
+      </li>
+      <li>
+        <span class="dot"></span><span class="when mono">7월 초</span>
+        <div class="what">이란 혁명수비대, 호르무즈 통과 유조선에 미사일 공격</div>
+      </li>
+      <li>
+        <span class="dot"></span><span class="when mono">7. 7</span>
+        <div class="what">미국, 대규모 보복 공습 — <strong>종전 20일 만에 붕괴</strong></div>
+      </li>
+      <li class="hot">
+        <span class="dot"></span><span class="when mono">7. 13</span>
+        <div class="what">트럼프, 3일 연속 야간 공습 지시 + <strong>"호르무즈 통행료 20%" 선언</strong> — 브렌트유 +9.6%</div>
+      </li>
+      <li class="hot">
+        <span class="dot"></span><span class="when mono">7. 14 (오늘)</span>
+        <div class="what">미군, 이란 해상 봉쇄 집행 시작 · 오늘 밤 美 6월 CPI 발표 + 연준 의장 첫 의회증언</div>
+      </li>
+    </ul>
+
+    <h2>아버지를 잃고 지도자가 된 남자</h2>
+    <p>지금 이란을 이끄는 사람, 모즈타바 하메네이입니다. 네, 사망한 하메네이의 아들이에요.</p>
+    <p>이 사람의 넉 달을 볼까요. 2월 공습으로 아버지를 잃었습니다. 이후 공습에서 아내와 아들도 잃은 것으로 전해집니다. 심지어 3월 초 후계자를 뽑던 회의장까지 폭격당했고, 한동안 본인 생사조차 확인이 안 되다가 관영매체 보도로 생존이 알려졌습니다. 그리고 3월 8일, 혁명수비대의 지지를 업고 최고지도자가 됩니다.</p>
+    <p>이런 사람에게 "협상하자"가 통할까요? 모즈타바 정권에게 남은 카드는 사실상 하나, 호르무즈 해협입니다. <strong>세계 원유와 LNG의 약 20%</strong>가 지나가는 길목이요. 유조선 공격은 무모해 보이지만, 신정권 입장에선 "우리 아직 여기 있다"는 가장 확실한 신호인 겁니다.</p>
+
+    <h2>전쟁을 수익 사업으로 만든 남자</h2>
+    <p>그런데 진짜 전례가 없는 건 트럼프의 응수입니다.</p>
+    <p>역사적으로 미국은 호르무즈에서 '무료 경비원'이었습니다. 1980년대 이란-이라크 전쟁 때 유조선 수백 척이 피격당하자, 미국은 쿠웨이트 유조선에 성조기를 달아주고 공짜로 호위해줬어요. 그게 세계 경찰의 역할이었죠.</p>
+    <p>그런데 이번엔 다릅니다. "호위해줄게, 대신 화물의 20% 내." <strong>군사 개입을 구독 서비스로 만든 겁니다.</strong></p>
+    <p>더 웃긴 건 타이밍이에요. 불과 지난달, 루비오 미 국무장관은 이란의 통행료 계획을 두고 "국제법상 어떤 나라도 국제 해협에서 통행료를 받을 수 없다"고 비판했습니다. 한 달 만에 자기네가 받겠다고 나선 거죠. 이란의 반응이 압권입니다.</p>
+
+    <blockquote class="pull">"우리는 '공정하게' 받겠다."<cite>— 트럼프의 통행료 선언에 대한 이란 정부의 반응</cite></blockquote>
+
+    <p>세계 안보가 걸린 해협에서 졸지에 톨게이트 요금 경쟁이 벌어진 겁니다.</p>
+
+    <h2>시장은 왜 하필 지금 놀랐나</h2>
+    <p>"어차피 넉 달째 전쟁 중이었잖아?" 맞습니다. 시장은 이 전쟁에 꽤 무뎌져 있었어요. '호르무즈 리스크는 뉴노멀'이라는 말까지 나왔으니까요. 그런데 이번엔 달랐습니다.</p>
+
+    <figure class="chart">
+      <figcaption>지정학 쇼크, 하루 만에 유가가 얼마나 뛰었나</figcaption>
+      <div class="sub">사건 당일 국제유가 상승률 (%)</div>
+      <div class="hbar">
+        <div class="lbl"><span>2019. 9 — 사우디 아람코 드론 피격</span><span class="val mono">+15%</span></div>
+        <div class="track"><div class="fill" style="width: 100%"></div></div>
+      </div>
+      <div class="hbar">
+        <div class="lbl"><span>2026. 4 — 호르무즈 재봉쇄</span><span class="val mono">+7%</span></div>
+        <div class="track"><div class="fill" style="width: 47%"></div></div>
+      </div>
+      <div class="hbar hot">
+        <div class="lbl"><span><strong>2026. 7. 13 — 통행료 선언 (이번)</strong></span><span class="val mono">+9.6%</span></div>
+        <div class="track"><div class="fill" style="width: 64%"></div></div>
+      </div>
+      <div class="foot">아람코 피격 때 유가는 2주 만에 제자리로 돌아왔다 — 설비는 고치면 되니까. 통행료는 다르다. 제도는 복구되지 않는다.</div>
+    </figure>
+
+    <p>공습은 언젠가 끝나지만, 통행료는 제도이기 때문입니다. 통행료가 진짜로 징수되기 시작하면 중동산 원유에는 지워지지 않는 웃돈이 영구적으로 붙습니다. <strong>시장이 놀란 건 미사일이 아니라 요금표였던 겁니다.</strong></p>
+
+    <h2>그래서 내 지갑은요</h2>
+    <p>이게 남의 나라 바다 이야기가 아닌 이유, 세 가지입니다.</p>
+
+    <div class="wallet">
+      <div class="wcard">
+        <div class="h"><b>기름값</b><span class="fig mono">중동 의존 70%</span></div>
+        <p>한국 수입 원유의 약 70%가 중동산, 대부분 호르무즈 경유. 이번 사이클에 국내 석유류 가격은 이미 전년 대비 최대 30.8% 상승. 통행세가 현실화되면 추가 상승 압력.</p>
+      </div>
+      <div class="wcard">
+        <div class="h"><b>물가 전체</b><span class="fig mono">최대 +1.6%p</span></div>
+        <p>기름값은 운송비를 타고 밥상물가까지 번진다. 전쟁 장기화 시 한국 소비자물가 상승률이 최대 1.6%포인트 높아질 수 있다는 전망.</p>
+      </div>
+      <div class="wcard">
+        <div class="h"><b>대출이자</b><span class="fig mono">인상 확률 50%</span></div>
+        <p>열흘 전 시장은 연준의 7월 동결을 82% 확신했다. 유가 폭등 + 매파 발언에 지금은 '인상' 확률 50%. 연준이 올리면 한국은행도 내리기 어렵고, 청구서는 대출자에게 온다.</p>
+      </div>
+    </div>
+
+    <p>그리고 공교롭게도 오늘 밤, 미국 6월 소비자물가지수(CPI)가 발표되고 신임 연준 의장의 첫 의회 증언이 잡혀 있습니다. 유가 쇼크가 숫자로 확인되는 첫날인 거죠. <strong>오늘 밤 나오는 숫자 하나에 세계 금리의 방향이 걸려 있습니다.</strong></p>
+
+    <h2>마무리</h2>
+    <p>정리하겠습니다. 아버지를 잃고 지도자가 된 남자는 해협을 흔드는 것 말고는 카드가 없고, 바다 건너의 남자는 그 위기를 수익 모델로 만들었습니다. 그 사이에서 유가는 6년 만에 최대폭으로 뛰었고, 그 계산서는 오늘 밤 CPI와 다음 달 여러분의 주유소 영수증으로 날아옵니다.</p>
+    <p class="closing">세계에서 가장 비싼 톨게이트는 하이패스도 안 됩니다. 당분간 우회로도 없고요.</p>
+  </article>
+
+  <footer>
+    <div class="src-t">참고 자료</div>
+    <ul>
+      <li>한국일보 「미국, 이란에 보복 공습 개시… "호르무즈 상선 피격 대응 조치"」</li>
+      <li>파이낸셜뉴스 「美·이란 MOU 체제 붕괴…트럼프 핵시설 공격 언급에 긴장 최고조」</li>
+      <li>MBC 「트럼프 '호르무즈 통제·20% 통행료' 선언」 · 「호르무즈 통행세 현실화되면?」</li>
+      <li>헤럴드경제 「트럼프 "호르무즈 안전통항 대가 '20% 통행료' 받겠다"」</li>
+      <li>이투데이 「'호르무즈 리스크' 뉴노멀…국제유가, 6년 만의 최대폭 상승」</li>
+      <li>파이낸셜뉴스 「유가 급등·월러 매파 발언에 7월 美 금리인상 확률 40%→50%」</li>
+      <li>뉴스1 「美 CPI·워시 첫 의회증언 '운명의 하루'」</li>
+    </ul>
+    <div class="disc">※ 이 글은 정보 제공 목적이며, 특정 자산에 대한 투자 권유가 아닙니다.</div>
+    <div class="brand">오늘의 <span>세계</span></div>
+  </footer>
+</div>
