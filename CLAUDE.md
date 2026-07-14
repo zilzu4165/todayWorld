@@ -11,7 +11,8 @@
 | 3. 딥 리서치 | `/research <주제>` | `research/YYYY-MM-DD-슬러그.md` |
 | 4. 글 작성 | `/write` | `posts/YYYY-MM-DD-슬러그/post.md`, `post.html` |
 | 5. SNS 콘텐츠 | `/sns` | `posts/YYYY-MM-DD-슬러그/sns.md` |
-| 6. 게시 | 사용자가 블로그/SNS에 수동 업로드 | — |
+| 6. 블로그 배포 | `/publish` | 커밋·푸시 → GitHub Pages 자동 배포 |
+| 7. 기타 게시 | 사용자가 네이버/티스토리/SNS에 수동 업로드 | — |
 
 사용자가 "오늘 거 시작하자" 같은 말을 하면 `/find-issues`부터 시작한다. 각 단계는 이전 단계의 오늘 날짜 파일을 읽어서 이어진다.
 
@@ -25,7 +26,4 @@
 ## 자동화
 
 - **매일 오전 7시(로컬)** scheduled task `todayworld-morning-issues`가 `/find-issues`와 동일한 작업을 자동 실행해 `issues/오늘날짜.md`를 만들어 둔다 (이미 파일이 있으면 건너뜀). 앱이 꺼져 있으면 다음 실행 시점에 실행된다.
-
-## 확장 아이디어 (아직 미구현)
-
-- GitHub Pages 자체 블로그 → post.html 자동 배포
+- **GitHub Pages 블로그**: https://zilzu4165.github.io/todayWorld/ — main에 푸시하면 GitHub Actions(`.github/workflows/deploy-pages.yml`)가 `scripts/build-site.mjs`로 빌드해 자동 배포. 리포는 공개(public)이므로 research/·issues/ 노트도 공개된다. 로컬 미리보기: `node scripts/build-site.mjs` 후 launch.json의 `blog-preview` 서버.
